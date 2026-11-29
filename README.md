@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Ömer Korkmaz 👋
 
-<!--
-**O-Korkmaz-Codimg/O-Korkmaz-Codimg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Electronic and Communication Engineering Student**
 
-Here are some ideas to get you started:
+I'm passionate about electronics, communication systems, cyber security, and building practical projects that connect hardware and software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Interests
+
+- Electronic circuits
+- Embedded systems
+- Communication systems
+- Coding and software development
+- Hardware prototyping
+
+## 🚀 Goals
+
+- Improve my engineering and programming skills
+- Build innovative electronics projects
+- Share what I learn through open-source work
+- Collaborate with developers and engineers
